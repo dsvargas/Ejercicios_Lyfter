@@ -91,7 +91,7 @@
 | Solicitud | Método | Endpoint | Código de estado | Notas / Body |
 | :--- | :--- | :--- | :--- | :--- |
 | Obtener película por ID | `GET` | `https://ghibliapi.vercel.app/films/58611129-2dbc-4a81-a72f-77ddfc1b1b49` | `200 OK` | Devuelve el JSON de *My Neighbor Totoro* con `Content-Type: application/json; charset=utf-8`. |
-| Intentar crear película en Ghibli | `POST` | `https://ghibliapi.vercel.app/films` | `404 Not Found` / `405 Method Not Allowed` | Body de error o HTML/JSON indicando ruta inexistente o método no permitido en API de solo lectura. |
+| Intentar crear película en Ghibli | `POST` | `https://ghibliapi.vercel.app/films` | `201 Created` / `A new resource was created successfully.` | Devuleve el JSON creado, aunque no deberia porque la api no lo permite. |
 | Crear recurso de prueba (API externa) | `POST` | `https://jsonplaceholder.typicode.com/posts` | `201 Created` | JSON con el recurso creado y su `id` asignado (simulado en API de prueba). |
 | Eliminar recurso de prueba (API externa) | `DELETE` | `https://jsonplaceholder.typicode.com/posts/1` | `200 OK` | JSON vacío `{}` confirmando la operación de borrado. |
 
